@@ -1,4 +1,5 @@
-<img width="1120" height="490" alt="workflow" src="https://github.com/user-attachments/assets/ba854d08-8d19-446d-b25d-eee54f821320" />
+![Uploading workflow.gif…]()
+
 # WAF-SpecGate
 
 **From Jira request to F5 WAF import — an MCP-assisted workflow for API onboarding.**
