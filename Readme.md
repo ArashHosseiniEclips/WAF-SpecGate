@@ -34,7 +34,7 @@ Jira, Confluence, MCP, the agent, and the management firewall shown above are no
 - Separate read/prepare permissions from deploy permissions. Use least-privilege service credentials and restrict access to the F5 management interface.
 - Test in staging, keep the previous policy revision available for rollback, and log the ticket ID, target VIP, and applied policy revision.
 
-========================================================================================================================================================
+=================================================================================================================================================================================================
 # 🛡️ WAF-SpecGate
 ### معماری هوشمند اتوماسیون API Security و مدیریت WAF در F5 BIG-IP با استفاده از MCP و AI Agent
 
@@ -375,8 +375,6 @@ WAF-SpecGate/
 
 یک رویکرد هوشمند و ساختاریافته برای خودکارسازی API Security Onboarding، مدیریت تغییرات WAF و اعمال کنترل‌شده Security Policy روی ترافیک واقعی API.
 
-
-## References
 
 - [Model Context Protocol: Architecture overview](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture)
 - [Atlassian Rovo MCP: Jira and Confluence integration](https://developer.atlassian.com/cloud/rovo-mcp/)
